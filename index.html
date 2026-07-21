@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bit Stack 2048</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1 class="title">Bit Stack 2048</h1>
+      <div class="controls">
+        <div class="score-box">
+          <span class="score-label">Puntos</span>
+          <span class="score-value" id="score">0</span>
+        </div>
+        <button class="btn-restart" id="btn-restart" type="button">Reiniciar</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="deck-zone" aria-label="Mazo">
+        <h2 class="section-title">Mazo</h2>
+        <div class="deck">
+          <div class="card card--current" id="current-card"></div>
+          <div class="deck-label">Carta actual</div>
+        </div>
+      </section>
+
+      <section class="game-zone" aria-label="Zona de juego">
+        <h2 class="section-title">Zona de Juego</h2>
+        <div class="columns">
+          <div class="column" data-column="0">
+            <div class="column-header">Col 1</div>
+            <div class="column-slots">
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+            </div>
+          </div>
+
+          <div class="column" data-column="1">
+            <div class="column-header">Col 2</div>
+            <div class="column-slots">
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+            </div>
+          </div>
+
+          <div class="column" data-column="2">
+            <div class="column-header">Col 3</div>
+            <div class="column-slots">
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+            </div>
+          </div>
+
+          <div class="column" data-column="3">
+            <div class="column-header">Col 4</div>
+            <div class="column-slots">
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+              <div class="slot"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <p class="game-status" id="game-status" hidden></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
